@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Streamlit config
+.streamlit/
+
+# Model cache
+*.bin
+*.safetensors
+huggingface/
+
+# Other
+.DS_Store

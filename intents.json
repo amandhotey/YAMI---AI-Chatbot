@@ -1,0 +1,35 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hello! I'm YAMI. How can I help you today?", "Hi there! What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "catch you later"],
+      "responses": ["Goodbye! Take care.", "See you soon!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "appreciate it"],
+      "responses": ["You're welcome! :)", "Happy to help!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "who are you", "your name"],
+      "responses": ["I'm YAMI, your friendly Python chatbot."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "what can you do", "features"],
+      "responses": ["I can greet, answer simple questions, and be expanded with new intents. Try saying 'hello' or ask 'what is your name'."]
+    }
+  ],
+  "fallbacks": [
+    "Sorry, I didn't quite get that. Could you rephrase?",
+    "I'm still learning. Try a simpler sentence?",
+    "Hmm… not sure yet. Want to try another question?"
+  ],
+  "similarity_threshold": 0.35
+}
